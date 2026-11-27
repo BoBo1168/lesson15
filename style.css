@@ -1,0 +1,51 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Rubik;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1220px;
+    margin: auto;
+    padding-top: 20px;
+}
+.menu{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    cursor: pointer;
+}
+.menu2{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    cursor: pointer;
+}
+.btn1{
+    padding: 10px 15px;
+    border-radius: 100px;
+    border: none;
+    background-color: #8BAC3E;
+    color: white;
+    cursor: pointer;
+}
+.head{
+    max-width: 100%;
+    margin: auto;
+    background-color: white;
+}
+
+
+
+
+@media(max-width: 500px){
+    .menu, .masuk{
+        display: none;
+    }
+    header{
+        padding: 8px;
+    }
+}
