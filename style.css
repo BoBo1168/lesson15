@@ -37,6 +37,57 @@ header{
     margin: auto;
     background-color: white;
 }
+.section1{
+    max-width: 100%;
+    margin: auto;
+    background-image: url(./Mask\ Group.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding-top: 100px;
+
+}
+.salad{
+    background-image: url(./Image\ \(39\).png);
+}
+.sec1{
+    max-width: 1220px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    
+}
+.comment{
+    position: relative;
+    z-index: 2;
+    bottom: 100px;
+    right: 80px;
+}
+.btn2{
+    padding: 8px 15px;
+    background-color: #F2F2F2;
+    color: black;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+}
+.sec1-box h1{
+    font-size: 54px;
+    font-weight: 500;
+    color: #8BAC3E;
+}
+.sec1-box p{
+    font-size: 16px;
+    font-weight: 400;
+    color: #757575;
+}
+.sec1-box{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
 
 
 
@@ -47,5 +98,21 @@ header{
     }
     header{
         padding: 8px;
+    }
+    .sec1{
+        flex-direction: column;
+        padding: 8px;
+    }
+    .sec1 img{
+        width: 80%;
+    }
+    .comment{
+    position: relative;
+    z-index: 2;
+    bottom: 100px;
+    left: 80px;
+}
+    .none {
+        display: none;
     }
 }
