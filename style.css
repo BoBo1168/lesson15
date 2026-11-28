@@ -87,6 +87,65 @@ header{
     flex-direction: column;
     gap: 20px;
 }
+.receipt{
+    font-size: 38px;
+    font-weight: 500;
+    max-width: 1220px;
+    margin: auto;
+    padding-top: 50px;
+}
+.section2{
+    max-width: 100%;
+    margin: auto;
+    margin-top: 40px;
+}
+.sec2{
+    display: flex;
+    align-items: start;
+    gap: 10px;
+    max-width: 1220px;
+    margin: auto;
+    overflow-y: hidden;
+}
+.category{
+    background-color: #F0FEEB;
+    padding: 25px 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+}
+.sec2-p1{
+    font-size: 22px;
+    padding: 10px;
+}
+.sec2-p2{
+    font-size: 16px;
+    padding: 10px;
+}
+.c1{
+    background-color: #E4F2F4;
+    padding: 40px 70px;
+    background-image: url(./115\ 2.png);
+    background-repeat: no-repeat;
+}
+.btn3{
+    padding: 20px 40px; 
+    color: white;
+    background-color: #8BAC3E;
+    border: none;
+    border-radius: 40px;
+}
+.btns{
+   display: flex;
+   gap: 20px;
+   justify-content: end;
+   max-width: 1220px;
+   margin: auto;
+   padding-top: 20px;
+}
+
 
 
 
@@ -115,4 +174,12 @@ header{
     .none {
         display: none;
     }
+    .receipt{
+        font-size: 24px;
+        padding-left: 18px;
+    }
+    .btns{
+        display: none;
+    }
+
 }
