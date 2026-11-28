@@ -40,7 +40,7 @@ header{
 .section1{
     max-width: 100%;
     margin: auto;
-    background-image: url(./Mask\ Group.png);
+    background-image: url(./115\ 2.png);
     background-repeat: no-repeat;
     background-size: cover;
     padding-top: 100px;
@@ -196,7 +196,144 @@ header{
     margin-top: 50px;
     margin-bottom: 50px;
 }
+.sec4 {
+    max-width: 100%;
+    margin: auto;
+    margin-top: 50px;
+}
 
+.f-box {
+    max-width: 1220px;
+    margin: auto;
+    background-color: #F9FFF6;
+    border-radius: 20px;
+    padding: 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    box-sizing: border-box;
+}
+
+.f-col1 {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.f-col1 img {
+    width: 180px;
+}
+
+.f-text {
+    font-size: 14px;
+    font-weight: 400;
+    color: #757575;
+    line-height: 1.6;
+}
+
+.f-icons {
+    display: flex;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.f-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #FFFFFF;
+    color: #8BAC3E;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+
+.f-icon:hover {
+    background-color: #8BAC3E;
+    color: #FFFFFF;
+}
+
+.f-col,
+.f-col2 {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.f-col h3,
+.f-col2 h3 {
+    font-size: 18px;
+    font-weight: 500;
+    color: #333333;
+    margin-bottom: 5px;
+}
+
+.f-col p {
+    font-size: 14px;
+    color: #757575;
+    cursor: pointer;
+}
+
+.f-col p:hover {
+    color: #8BAC3E;
+}
+
+.f-form {
+    display: flex;
+    align-items: center;
+}
+
+.f-form input {
+    padding: 12px 15px;
+    border: 1px solid #000000;
+    border-right: none;
+    border-radius: 8px 0 0 8px;
+    outline: none;
+    font-size: 14px;
+    width: 190px;
+    background-color: #FFFFFF;
+}
+
+.f-btn {
+    padding: 13px 18px;
+    background-color: #8BAC3E;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 0 8px 8px 0;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.f-info {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 5px;
+}
+
+.f-info p {
+    font-size: 14px;
+    color: #333333;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.f-info i {
+    color: #8BAC3E;
+    font-size: 16px;
+}
+.fabars{
+    width: 39px;
+    height: 39px;
+}
+.f-tel{
+    display: none;
+}
 
 
 
@@ -237,7 +374,7 @@ header{
         display: none;
     }
     .trend{
-        width: 60%;
+        width: 80%;
         margin: auto;
     }
     .tr{
@@ -245,6 +382,16 @@ header{
     }
     .btn4{
         display: none;
+    }
+    .sec4{
+        display: none;
+    }
+    .f-tel{
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        margin-top: 20px;
+        margin-bottom: 20px;
     }
 
 }
